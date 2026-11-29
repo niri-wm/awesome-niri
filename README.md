@@ -60,6 +60,7 @@ For utilities that assist in managing windows and workspaces.
 - [niri-scratchpad-rs](https://github.com/argosnothing/niri-scratchpad-rs) - Dynamic scratchpads.
 - [niri-sidebar](https://github.com/Vigintillionn/niri-sidebar) - Manage windows using a floating sidebar.
 - [nirimap](https://github.com/alexandergknoll/nirimap) - A minimal workspace minimap overlay.
+- [noriwm](https://github.com/madmedicnl/noriwm) — A niri fork with optional floating and master-stack workspaces, keyboard stack ordering, and an opt-in floating titlebar.
 - [nsticky](https://github.com/lonerOrz/nsticky) - A utility to make windows visible across all workspaces.
 - [oniri](https://github.com/Antiz96/oniri) - A tool that automatically maximizes the only window in a workspace.
 - [wl-freeze](https://github.com/Zerodya/wl-freeze) - Utility to suspend a game process and other programs.

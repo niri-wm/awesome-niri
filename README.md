@@ -102,6 +102,7 @@ For tools that integrate niri with other system components or automate tasks.
 - [niri-screenshot-tools](https://codeberg.org/whenthesilly/niri-screenshot-tools) - A program that sends screenshots taken in niri to an annotator or uploads them to a server.
 - [niri-settings](https://github.com/stefonarch/niri-settings) - Basic configuration GUI for niri config.
 - [nirimod](https://github.com/srinivasr/nirimod) - A visual, interactive configuration interface.
+- [WaylandShot](https://github.com/vanlueckn/WaylandShot) - ShareX-style tool to capture, annotate, record and upload, which reads outputs and windows through niri IPC and prints niri key bindings.
 
 ## Custom Shaders
 - [Nirimation](https://github.com/XansiVA/nirimation) - A host for custom shaders to be used as animations.

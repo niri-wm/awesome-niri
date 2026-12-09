@@ -104,7 +104,6 @@ For tools that integrate niri with other system components or automate tasks.
 - [niri-settings](https://github.com/stefonarch/niri-settings) - Basic configuration GUI for niri config.
 - [nirimod](https://github.com/srinivasr/nirimod) - A visual, interactive configuration interface.
 
-
 ## Custom Shaders
 - [Nirimation](https://github.com/XansiVA/nirimation) - A host for custom shaders to be used as animations.
 - [shaders](https://github.com/liixini/shaders) - A collection of custom shaders.

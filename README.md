@@ -108,6 +108,7 @@ For tools that integrate niri with other system components or automate tasks.
 - [shaders](https://github.com/liixini/shaders) - A collection of custom shaders.
 
 ## Bars and Widgets
+- [Awe](https://github.com/TattvaOrg/Awe) - Expensive material theme-based widgets for Linux desktops.
 - [ashell](https://github.com/MalpenZibo/ashell) - A ready to go Wayland status bar.
 - [bar-rs](https://github.com/faervan/bar-rs) - A simple status bar, written using iced-rs.
 - [eww-niri-workspaces](https://github.com/druskus20/eww-niri-workspaces) - A Rust binary that outputs workspace information from niri-ipc to be consumed by eww.

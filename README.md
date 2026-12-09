@@ -104,6 +104,7 @@ For tools that integrate niri with other system components or automate tasks.
 - [nirimod](https://github.com/srinivasr/nirimod) - A visual, interactive configuration interface.
 
 ## Custom Shaders
+- [Lniri](https://github.com/TattvaOrg/Lniri) - Liquid effect & glassmorphism for Niri
 - [Nirimation](https://github.com/XansiVA/nirimation) - A host for custom shaders to be used as animations.
 - [shaders](https://github.com/liixini/shaders) - A collection of custom shaders.
 

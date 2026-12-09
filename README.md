@@ -122,6 +122,7 @@ For tools that integrate niri with other system components or automate tasks.
 - [waybar-niri-windows](https://github.com/calico32/waybar-niri-windows) - A module for Waybar that displays a focus indicator for the current workspace.
 
 ## Custom Shells
+- [Agility-shell](https://github.com/TattvaOrg/agility-shell) - A lightweight desktop shell for niri.
 - [Delta Shell](https://github.com/Sinomor/delta-shell) - A desktop shell based on AGS with many features.
 - [desktop-shell](https://github.com/hashankur/desktop-shell) - Custom AGS shell for Wayland compositors supporting wayland-layer-shell.
 - [Dux Modular Shell](https://github.com/duxlabs-dev/dux-shell) - Quickshell based shell featuring Material 3 design principles, with a heavy focus on functionality and customizability.

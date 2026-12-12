@@ -133,6 +133,7 @@ For tools that integrate niri with other system components or automate tasks.
 - [Niri GTK](https://github.com/sameoldlab/niri-gtk) - GTK bindings to niri IPC.
 - [Noctalia](https://github.com/noctalia-dev/noctalia) - A sleek, customizable desktop shell crafted for Wayland.
 - [qml-niri](https://github.com/imiric/qml-niri) - A QML plugin for interacting with niri via its IPC protocol.
+- [Rivet Shell](https://github.com/rivetsoft/apps/tree/main/apps/rivet-shell) - A Rust and egui desktop shell with a panel, dock, launcher and quick settings that shows niri workspaces (pre-release).
 
 ## DE Integration
 - [niri on Cosmic](https://github.com/Drakulix/cosmic-ext-extra-sessions) - A Cosmic extension that allows niri as a session option, allowing you to use niri with the [Cosmic desktop environment](https://github.com/pop-os/cosmic-epoch).

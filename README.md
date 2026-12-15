@@ -76,6 +76,7 @@ For managing wallpapers and other visual elements.
 
 - [hyprlax](https://github.com/sandwichfarm/hyprlax) - Smooth parallax wallpaper daemon.
 - [pandora](https://github.com/PandorasFox/pandora) - Parallax-scrolling wallpaper daemon for Wayland.
+- [Wallarium](https://github.com/wallarium/wallarium) - Live wallpaper engine for Wallpaper Engine scenes, videos and web wallpapers. Follows the niri IPC event stream to slow down or pause wallpapers on covered outputs.
 - [wayvid](https://github.com/YangYuS8/wayvid) - A dynamic video wallpaper engine for Wayland compositors.
 
 ### System Integration and Automation

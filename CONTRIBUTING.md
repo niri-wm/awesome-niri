@@ -1,6 +1,6 @@
 # Contributing
 
-Awesome niri is a curated list of resources related to niri; it is not an exhaustive list. So having a project in the list implies a baseline of trust, stability, and usability for niri users. Note that **LLM usage isn’t banned** --- projects are judged on quality, reliability, and author stewardship, not on which tools wrote the code.
+Awesome niri is a curated list of resources related to niri; it is not an exhaustive list. So having a project in the list implies a baseline of trust, stability, and usability for niri users. Note that **LLM usage isn’t banned** — projects are judged on quality, reliability, and author stewardship, not on which tools wrote the code.
 
 ## Inclusion Criteria
 
@@ -13,7 +13,7 @@ Criteria for inclusion of a project in the list. These are strictly enforced.
 - Should have a clear README that explains what the project is, how to install/run it, how to configure it, and includes a license/usage terms.
 - Adds distinct value compared to what’s already on the list (or is notably better/maintained).
 - For small, focused utilities/scripts (e.g., an IPC helper or single-purpose script), low commit activity is fine if the tool is feature-complete, works on current niri, and doesn’t leave breaking bugs unresolved.
-- Larger/complex projects (shells, GUIs, daemons, config managers) should show stronger signs of ongoing care --- proper documentation, responsive issue/bug handling, releases or steady history, and ideally some external usage/traction.
+- Larger/complex projects (shells, GUIs, daemons, config managers) should show stronger signs of ongoing care — proper documentation, responsive issue/bug handling, releases or steady history, and ideally some external usage/traction.
 - Distro entries in [Distro Integration section](https://github.com/niri-wm/awesome-niri/?tab=readme-ov-file#distro-integration) should be recognized by [Distrowatch](https://distrowatch.com). Otherwise, please add them to [Showcase section](https://github.com/niri-wm/awesome-niri/discussions/30).
 
 ## Entry Format
@@ -27,12 +27,12 @@ Basic entry formatting requirements can be checked via [awesome-lint](https://gi
 
 ## Submitting a PR
 
-- Projects submitted by their creator or maintainer are allowed, but require visible community interest before being merged --- ideally a couple of brief comments from independent users who actually use the project (silent upvotes carry less weight). Please don't solicit upvotes in niri community channels. Self-submissions without independent interest after 30 days may be closed, and can be resubmitted later.
+- Projects submitted by their creator or maintainer are allowed, but require visible community interest before being merged — ideally a couple of brief comments from independent users who actually use the project (silent upvotes carry less weight). Please don't solicit upvotes in niri community channels. Self-submissions without independent interest after 30 days may be closed, and can be resubmitted later.
 - Make an individual pull request for each suggestion.
 - Search through the previous pull requests before making a new one! 🙏
 - Expand on why the resource is useful in your pull request if needed.
 - Double-check your spelling and grammar! 😁
-- Add new categories or improve existing categories if possible --- it's welcome!
+- Add new categories or improve existing categories if possible — it's welcome!
 
 ## Review & Removal
 

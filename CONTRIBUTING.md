@@ -27,7 +27,7 @@ Basic entry formatting requirements can be checked via [awesome-lint](https://gi
 
 ## Submitting a PR
 
-- Projects submitted by their creator or maintainer are allowed, but require visible community interest before being merged — ideally a couple of brief comments from independent users who actually use the project (silent upvotes carry less weight). Please don't solicit upvotes in niri community channels. Self-submissions without independent interest after 30 days may be closed, and can be resubmitted later.
+- Projects submitted by their creator or maintainer are allowed, but may require visible community interest before being merged — ideally a couple of brief comments from independent users who actually use the project (silent upvotes carry less weight). Please don't solicit upvotes in niri community channels. Self-submissions without independent interest after 30 days may be closed, and can be resubmitted later.
 - Make an individual pull request for each suggestion.
 - Search through the previous pull requests before making a new one! 🙏
 - Expand on why the resource is useful in your pull request if needed.

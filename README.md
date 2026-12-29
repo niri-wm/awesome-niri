@@ -145,4 +145,4 @@ For tools that integrate niri with other system components or automate tasks.
 
 ## Rices and OOTB Setups
 - [Setup Showcase](https://github.com/niri-wm/niri/discussions/325) - A showcase of niri setups, where users can share their configurations and get inspiration from others.
-- [OOTB setups](https://github.com/Vortriz/awesome-niri/discussions/30) - A collection of out-of-the-box niri configurations that can be easily installed to get a fully functional setup quickly.
+- [OOTB setups](https://github.com/niri-wm/awesome-niri/discussions/30) - A collection of out-of-the-box niri configurations that can be easily installed to get a fully functional setup quickly.

@@ -39,7 +39,7 @@
                             includes = [ "*.md" ];
                             options = [
                                 "--tab-width"
-                                "4"
+                                "2"
                             ];
                         };
                     };

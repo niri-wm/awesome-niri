@@ -18,8 +18,8 @@ Criteria for inclusion of a project in the list. These are strictly enforced.
 
 ## Entry Format
 
-- Use the following format: `[Resource Title](url) — Description.` Keep descriptions short and simple. They should be **written by a human**.
-- For forks, use this format: `[new-name](new-url) — Description ([original-name](original-url) fork)`.
+- Use the following format: `[Resource Title](url) - Description.` Keep descriptions short and simple. They should be **written by a human**.
+- For forks, use this format: `[new-name](new-url) - Description ([original-name](original-url) fork)`.
 - Keep entries sorted alphabetically by title, not lexicographically.
 - The docs for niri state that "niri" is canonically written in lower-case. So "Niri" is fine in the item name if the item is named such, but please use "niri" in the item description. If it is at the start of a sentence then try to reframe it such that the sentence does not start with it. Only capitalize it if absolutely necessary!
 

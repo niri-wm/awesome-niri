@@ -10,7 +10,7 @@ Criteria for inclusion of a project in the list. These are strictly enforced.
   - Made specifically for niri.
   - Works with other compositors too but interacts uniquely with niri.
 - Should be at least 30 days old since the first public commit/release at the time of adding to the list.
-- Should have a clear README that explains what the project is, how to install/run it, how to configure it, and includes a license/usage terms.
+- Should have a clear README/documentation that explains what the project is, how to install/run it, and how to configure it. The project should also include a license/usage terms.
 - Adds distinct value compared to what’s already on the list (or is notably better/maintained).
 - For small, focused utilities/scripts (e.g., an IPC helper or single-purpose script), low commit activity is fine if the tool is feature-complete, works on current niri, and doesn’t leave breaking bugs unresolved.
 - Larger/complex projects (shells, GUIs, daemons, config managers) should show stronger signs of ongoing care — proper documentation, responsive issue/bug handling, releases or steady history, and ideally some external usage/traction.

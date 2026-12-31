@@ -1,35 +1,24 @@
 {
   "nodes": {
-    "awesome-lint": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "systems": [
-          "systems"
-        ]
-      },
+    "empty": {
+      "flake": false,
       "locked": {
-        "lastModified": 1764611393,
-        "narHash": "sha256-vvAlyH57CTXQh5PhkKLyOI7TKEbzxbacAC357G/Y+x0=",
-        "owner": "tomodachi94",
-        "repo": "awesome-lint.nix",
-        "rev": "01fb2dea3ba95a1bb159d09e1fc817adca63fb23",
-        "type": "github"
+        "narHash": "sha256-d6xi4mKdjkX2JFicDIv5niSzpyI0m/Hnm8GGAIU04kY=",
+        "type": "file",
+        "url": "file:///dev/null"
       },
       "original": {
-        "owner": "tomodachi94",
-        "repo": "awesome-lint.nix",
-        "type": "github"
+        "type": "file",
+        "url": "file:///dev/null"
       }
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798263493,
-        "narHash": "sha256-Xzd94Vb2UCVgPn2bCJ3LAsga+oRiIb8/d8sUdNqcZNY=",
+        "lastModified": 1798613536,
+        "narHash": "sha256-rI7bDbY2rfK1YowuoHYtnbwXe7WD2nwa+HBCUgoArbw=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0",
+        "rev": "c844c734907996d0ba3628f9b4815934b41e6248",
         "type": "github"
       },
       "original": {
@@ -41,9 +30,9 @@
     },
     "root": {
       "inputs": {
-        "awesome-lint": "awesome-lint",
         "nixpkgs": "nixpkgs",
-        "systems": "systems"
+        "systems": "systems",
+        "vpkgs": "vpkgs"
       }
     },
     "systems": {
@@ -58,6 +47,30 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "vpkgs": {
+      "inputs": {
+        "empty": "empty",
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "systems": [
+          "systems"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798710739,
+        "narHash": "sha256-qXkaEO5IkH9/lP166R+Vpw8XMNwuVowalP0PbrmOyEU=",
+        "owner": "Vortriz",
+        "repo": "vpkgs",
+        "rev": "13455202e59a03437e4ab3d07466827bf00d9796",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Vortriz",
+        "repo": "vpkgs",
         "type": "github"
       }
     }

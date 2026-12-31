@@ -4,8 +4,8 @@
     inputs = {
         nixpkgs.url = "github:nixos/nixpkgs?ref=nixpkgs-unstable";
         systems.url = "github:nix-systems/default";
-        awesome-lint = {
-            url = "github:tomodachi94/awesome-lint.nix";
+        vpkgs = {
+            url = "github:Vortriz/vpkgs";
             inputs.nixpkgs.follows = "nixpkgs";
             inputs.systems.follows = "systems";
         };
@@ -47,7 +47,7 @@
             );
 
             packages = forAllSystems (pkgs: {
-                lint = inputs.awesome-lint.packages.${pkgs.stdenv.hostPlatform.system}.awesome-lint;
+                lint = inputs.vpkgs.legacyPackages.${pkgs.stdenv.hostPlatform.system}.awesome-lint;
             });
 
             devShells = forAllSystems (pkgs: {

@@ -108,6 +108,7 @@ For tools that integrate niri with other system components or automate tasks.
 - [nirimod](https://github.com/srinivasr/nirimod) - A visual, interactive configuration interface.
 
 ## Custom Shaders
+- [NiriFX](https://github.com/jturbide/niri-fx) - A collection of customizable window effects and animations for niri.
 - [Nirimation](https://github.com/XansiVA/nirimation) - A host for custom shaders to be used as animations.
 - [shaders](https://github.com/liixini/shaders) - A collection of custom shaders.
 

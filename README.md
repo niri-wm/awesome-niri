@@ -130,6 +130,7 @@ For tools that integrate niri with other system components or automate tasks.
 - [Delta Shell](https://github.com/Sinomor/delta-shell) - A desktop shell based on AGS with many features.
 - [desktop-shell](https://github.com/hashankur/desktop-shell) - Custom AGS shell for Wayland compositors supporting wayland-layer-shell.
 - [Dux Modular Shell](https://github.com/duxlabs-dev/dux-shell) - Quickshell based shell featuring Material 3 design principles, with a heavy focus on functionality and customizability.
+- [Evoker Shell](https://github.com/Imperiumjervi/evoker-shell) - Lightweight, pure-Rust TUI-styled Wayland desktop shell for Niri with adaptive palettes, bars, widgets, lockscreen, and reversible app themes.
 - [Exo](https://github.com/debuggyo/Exo) - A Material 3 inspired desktop shell created with Ignis.
 - [Glimpse](https://github.com/alex-oleshkevich/glimpse) - A niri-first Wayland desktop shell toolkit with a panel, wallpaper, lock screen, night light, and idle management.
 - [GPUi Shell](https://github.com/andre-brandao/gpui-shell) - A GPUI based shell written in Rust.
